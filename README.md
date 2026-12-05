@@ -59,7 +59,7 @@ First navigate to the Project Materials & Instructions. This will show the bill 
 ## What's missing from the project
 
 ## Team
-Current team (Fall 2026, V1): Emma A, Devon F, Nathaniel V, and Lily V
+Current team (Fall 2026, V1): Emma A, Devon F, Nathaniel V, and Lily V.
 
 ## References
 [1]Concept-Bytes, “OpenChess - a Smart Chess Board You Can Build at Home!,” GitHub. Accessed: Dec. 05, 2026. [Online]. Available: https://github.com/joojoooo/OpenChess
