@@ -16,7 +16,7 @@ First navigate to the Project Materials & Instructions. This will show the bill 
 ### Bill of Materials (BOM)
 
 | **Part Type** | **Part Name** | **Quantity** |
-|---|---|
+|---|---|---|
 | Hall Effect Sensors | DRV5032FALPGM | 64 |
 | PISO Shift Registers | SN74HC165 | 8 |
 | Magnets | 50 Neodymium Magnet | 32 |
