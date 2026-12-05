@@ -1,7 +1,7 @@
-# Wizard Chess (V1)
+# ♟️ Wizard Chess (V1)
 <img width="2880" height="2160" alt="FullChess" src="https://github.com/user-attachments/assets/5a681b99-be63-4e84-8000-74ec65a59413" />
 
-## Summary
+## 🎯 Summary
 Wizaard Chess is an open source chessboard that aims to have a physical chessboard that can record the pieces, positions, and movements of a chess game. This project combines the experience of playing on a physical chessboard with some of the advantages of a digital chess game. Using shift registers, hall effect sensors, and magnets Wizard Chess senses where pieces are on the squares and records that information. Using other open source chess libraries the board is able to detect and record moves. When an illegal move is made the board alerts the player on the display screens. Display screens also display a clock that players can adjust the time limit of as well as stop and start with buttons on their side of the board. It is built by students of the [Open Source Hardaware Enterprise (oshe.io) 
 ](https://openhardware.eit.mtu.edu/) at Michigan Technological University.
 
@@ -10,8 +10,8 @@ Wizaard Chess is an open source chessboard that aims to have a physical chessboa
 ### What V1 does (as of Fall 2026)
 Add table about reading stuff and piece reading capabilities
 
-## Getting Started
-### Bill of Materials (BOM)
+## 💻 Getting Started
+### 🧱 Bill of Materials (BOM)
 
 | **Part Type** | **Part Name** | **Quantity** |
 |---|---|---|
@@ -31,7 +31,7 @@ Add table about reading stuff and piece reading capabilities
 
 For more information like cost and store links look at: [Bill_of_Materials.txt](<Project Materials & Instructions/Bill_of_Materials.txt>)
 
-### Tools Used
+### 🔧 Tools Used
 | **Tool** |
 |---|
 | 3D Printer |
@@ -40,7 +40,7 @@ For more information like cost and store links look at: [Bill_of_Materials.txt](
 | Allen Key Set |
 | Drill w/Drill Bits |
 
-### Documentation
+### 📑 Documentation
 | **Start here** | **Link**|
 |---|---|
 | **README** | (You are already here!) |
@@ -52,7 +52,7 @@ For more information like cost and store links look at: [Bill_of_Materials.txt](
 | Assembly Documentation | Link |
 | Testing | Link |
 
-### Repository Navigation
+### 🧭 Repository Navigation
 | **Folder** | **Contents** |
 |---|---|
 | [Chessboard CAD](<Chessboard CAD>) | STL files for all needed CAD pieces and link to editable CAD model |
@@ -62,13 +62,13 @@ For more information like cost and store links look at: [Bill_of_Materials.txt](
 | [Testing](<Testing>) | Test code for chess library and sensors |
 | [prototpye](<prototype>) | Final code for the functional prototype |
 
-## What's missing from the project
-The functional protoype still has a couple bugs that are to be worked on in Spring 2027. With the current chess engine, certain check and checkmate combinations are not recognized. Some more advanced commone chess moves like castling are not recongnized. These complications may cause the game to break or may require players to take back the moves that were made.
+## ⚠️ What's missing from the project
+The functional protoype still has a couple bugs that are to be worked on in Spring 2027. With the current chess engine, certain check and checkmate combinations are not recognized. Some more advanced commone chess moves like castling are not recongnized. These complications may cause the game to break or may require players to take back the moves that were made. The current push buttons move from the bottom which can make assembly and sometimes gameplay a little tricky.
 
-## Team
+## 👥 Team
 Current team (Fall 2026, V1): Emma A, Devon F, Nathaniel V, and Lily V.
 
-## References
+## 📚 References
 [1]Concept-Bytes, “OpenChess - a Smart Chess Board You Can Build at Home!,” GitHub. Accessed: Dec. 05, 2026. [Online]. Available: https://github.com/joojoooo/OpenChess
 
 [2]Rinky-Dink Electronics, Henning Karlsen, “OLED_I2C - Rinky-Dink Electronics,” Rinky-Dink Electronics. Accessed: Dec. 05, 2026. [Online]. Available: http://rinkydinkelectronics.com/library.php?id=79
