@@ -15,6 +15,16 @@ First navigate to the Project Materials & Instructions. This will show the bill 
 ## Getting Started
 ### Bill of Materials (BOM)
 
+| **Part Type** | **Part Name** | **Quantity** |
+|---|---|
+| Hall Effect Sensors | DRV5032FALPGM | 64 |
+| PISO Shift Registers | SN74HC165 | 8 |
+| Magnets | 50 Neodymium Magnet | 32 |
+| OLED Displays | 5 Hosyond 0.96" OLEDs | 4 |
+| Push Buttons | D6R90 F2 LFS | 5 |
+
+For more information like cost and store links look at: (file path to the BOM)
+
 ### Tools Used
 
 ### Documentation
