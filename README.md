@@ -63,6 +63,7 @@ For more information like cost and store links look at: [Bill_of_Materials.txt](
 | [prototpye](<prototype>) | Final code for the functional prototype |
 
 ## What's missing from the project
+The functional protoype still has a couple bugs that are to be worked on in Spring 2027. With the current chess engine, certain check and checkmate combinations are not recognized. Some more advanced commone chess moves like castling are not recongnized. These complications may cause the game to break or may require players to take back the moves that were made.
 
 ## Team
 Current team (Fall 2026, V1): Emma A, Devon F, Nathaniel V, and Lily V.
