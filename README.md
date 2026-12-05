@@ -74,3 +74,7 @@ Current team (Fall 2026, V1): Emma A, Devon F, Nathaniel V, and Lily V.
 [2]Rinky-Dink Electronics, Henning Karlsen, “OLED_I2C - Rinky-Dink Electronics,” Rinky-Dink Electronics. Accessed: Dec. 05, 2026. [Online]. Available: http://rinkydinkelectronics.com/library.php?id=79
 
 [3]GitHub, “A Chess Engine in C,” GitHub repository codewitch-honey-crisis/htcw_chess. Accessed: Dec. 05, 2026. [Online]. Available: https://github.com/codewitch-honey-crisis/htcw_chess
+
+## License
+This project including design files, source code, and more is licensed under [GNU Public License v3.0](<LICENSE>)
+  
