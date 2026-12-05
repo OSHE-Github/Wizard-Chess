@@ -53,6 +53,9 @@ For more information like cost and store links look at: [Bill_of_Materials.txt](
 | Testing | Link |
 
 ### Repository Navigation
+| **Folder** | **Contents** |
+|---|---|
+|
 First navigate to the Project Materials & Instructions. This will show the bill of materials for the project. Listed in it is all if the parts that were used in the project, as well as the amount needed for each part, the cost, and link to purchase the part for yourself! Also under this section will be the Assembly Documentation.  To find the CAD files navigate to the Chessboard CAD folder. In there will be a file called LinkToCAD.txt. The link in the document will take you to an onshape file that can be copied. This file contains the full CAD for the project! Next, find the Chess Board KiCAD. This is the schematic for the board and will tell you how the electronics are supposed to be connected. Once you are ready for testing, there are files for tetsting the shift registers on their own, testing the shift registers with the hall effect sensors, and testing the chess library.
 
 
