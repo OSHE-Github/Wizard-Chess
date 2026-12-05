@@ -7,10 +7,8 @@ Wizaard Chess is an open source chessboard that aims to have a physical chessboa
 
 **Project state: functional prototype (Fall 2026).** The chessboard is almost fully functional, but still has a few quirks here and there. Check out the [What's missing](#-whats-missing) section to learn more.
 
-### What V1 does
-
-## Repository Navigation:
-First navigate to the Project Materials & Instructions. This will show the bill of materials for the project. Listed in it is all if the parts that were used in the project, as well as the amount needed for each part, the cost, and link to purchase the part for yourself! Also under this section will be the Assembly Documentation.  To find the CAD files navigate to the Chessboard CAD folder. In there will be a file called LinkToCAD.txt. The link in the document will take you to an onshape file that can be copied. This file contains the full CAD for the project! Next, find the Chess Board KiCAD. This is the schematic for the board and will tell you how the electronics are supposed to be connected. Once you are ready for testing, there are files for tetsting the shift registers on their own, testing the shift registers with the hall effect sensors, and testing the chess library.
+### What V1 does (as of Fall 2026)
+Add table about reading stuff and piece reading capabilities
 
 ## Getting Started
 ### Bill of Materials (BOM)
@@ -26,8 +24,28 @@ First navigate to the Project Materials & Instructions. This will show the bill 
 For more information like cost and store links look at: [Bill_of_Materials.txt](<Project Materials & Instructions/Bill_of_Materials.txt>)
 
 ### Tools Used
+| **Tool** |
+|---|
+| 3D Printer |
+| Soldering Iron |
+| Wire Stripper |
+| Allen Key Set |
 
 ### Documentation
+| **Start here** | **Link**|
+|---|---|
+| **README** | (You are already here!) |
+| Bill of Materials | Link |
+| Tool Requirements | Link |
+| Datasheets | Link |
+| CAD | Link |
+| KiCad | Link |
+| Assembly Documentation | Link |
+| Testing | Link |
+
+## Repository Navigation:
+First navigate to the Project Materials & Instructions. This will show the bill of materials for the project. Listed in it is all if the parts that were used in the project, as well as the amount needed for each part, the cost, and link to purchase the part for yourself! Also under this section will be the Assembly Documentation.  To find the CAD files navigate to the Chessboard CAD folder. In there will be a file called LinkToCAD.txt. The link in the document will take you to an onshape file that can be copied. This file contains the full CAD for the project! Next, find the Chess Board KiCAD. This is the schematic for the board and will tell you how the electronics are supposed to be connected. Once you are ready for testing, there are files for tetsting the shift registers on their own, testing the shift registers with the hall effect sensors, and testing the chess library.
+
 
 ## What's missing
 
