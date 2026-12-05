@@ -20,6 +20,11 @@ Add table about reading stuff and piece reading capabilities
 | Magnets | 50 Neodymium Magnet | 32 |
 | OLED Displays | 5 Hosyond 0.96" OLEDs | 4 |
 | Push Buttons | D6R90 F2 LFS | 5 |
+| Large Bolts | M5x15 Bolts | 4 |
+| Large Nuts | M5 Nuts | 4 |
+| Small Bolts | M2 Bolts | 4 |
+| Small Nuts | M2 Nuts | 4 |
+| Super Glue | Gorilla Glue | 1 |
 
 For more information like cost and store links look at: [Bill_of_Materials.txt](<Project Materials & Instructions/Bill_of_Materials.txt>)
 
@@ -30,6 +35,7 @@ For more information like cost and store links look at: [Bill_of_Materials.txt](
 | Soldering Iron |
 | Wire Stripper |
 | Allen Key Set |
+| Drill w/Drill Bits |
 
 ### Documentation
 | **Start here** | **Link**|
