@@ -60,7 +60,7 @@ For more information like cost and store links look at: [Bill_of_Materials.txt](
 | [Datasheets](<Datasheets>) | Datasheets for all sensors and electrical compoenents |
 | [Project Materials & Instructions](<Project Materials & Instructions>) | Assembly documentation, tool requirements, and bill of materials |
 | [Testing](<Testing>) | Test code for chess library and sensors |
-| [prototpye](<prototype>) | |
+| [prototpye](<prototype>) | Final code for the functional prototype |
 
 ## What's missing from the project
 
