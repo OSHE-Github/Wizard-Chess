@@ -23,7 +23,7 @@ First navigate to the Project Materials & Instructions. This will show the bill 
 | OLED Displays | 5 Hosyond 0.96" OLEDs | 4 |
 | Push Buttons | D6R90 F2 LFS | 5 |
 
-For more information like cost and store links look at: 'Project Materials & Instructions/Bill_of_Materials.txt/'
+For more information like cost and store links look at: 'Project-Materials-&-Instructions/Bill_of_Materials.txt/'
 
 ### Tools Used
 
