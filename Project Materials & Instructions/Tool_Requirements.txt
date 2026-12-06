@@ -1,3 +1,6 @@
 Tool Requirements:
 3D Printer
 Soldering Iron
+Wire Stripper
+Allen Key Set
+Drill w/Drill Bits
