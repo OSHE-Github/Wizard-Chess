@@ -44,13 +44,14 @@ For more information like cost and store links look at: [Bill_of_Materials.txt](
 | **Start here** | **Link**|
 |---|---|
 | **README** | (You are already here!) |
-| Bill of Materials | Link |
-| Tool Requirements | Link |
-| Datasheets | Link |
-| CAD | Link |
-| KiCad | Link |
-| Assembly Documentation | Link |
-| Testing | Link |
+| Bill of Materials | [Link](<Project Materials & Instructions/Bill_of_Materials.txt>) |
+| Tool Requirements | [Link](<Project Materials & Instructions/Tool_Requirements.txt>) |
+| Datasheets | [Link](<Datasheets>) |
+| CAD | [Link](<Chessboard CAD>) |
+| KiCad | [Link](<Chessboard KiCad>) |
+| Assembly Documentation | [Link](<Project Materials & Instructions/Assembly Documentation.pdf>) |
+| Testing | [Link](<Testing>) |
+| Prototype | [Link](<prototype>) |
 
 ### 🧭 Repository Navigation
 | **Folder** | **Contents** |
