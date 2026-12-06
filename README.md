@@ -8,7 +8,11 @@ Wizard Chess is an open source chessboard that aims to have a physical chessboar
 **Project state: functional prototype (Fall 2026).** The chessboard is almost fully functional, but still has a few quirks here and there. Check out the [What's missing from the project](#-what's-missing-from-the-project-) section to learn more.
 
 ### What V1 does (as of Fall 2026)
-Add table about reading stuff and piece reading capabilities
+| **Subsystem** | **Capabilities**|
+|---|---|
+| Sensors |
+| User Interface |
+| Firmware |
 
 ## 💻 Getting Started
 ### 🧱 Bill of Materials (BOM)
