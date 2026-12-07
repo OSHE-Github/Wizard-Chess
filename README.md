@@ -1,5 +1,5 @@
 # ♟️ Wizard Chess (V1)
-<img width="2880" height="2160" alt="FullChess" src="https://github.com/user-attachments/assets/5a681b99-be63-4e84-8000-74ec65a59413" />
+<img width="3144" height="4192" alt="IMG_7093 Copy" src="https://github.com/user-attachments/assets/8cb4c4c9-dc9a-4b55-9608-4a1fc0e77a8e" />
 
 ## 🎯 Summary
 Wizard Chess is an open-source chessboard that aims to have a physical chessboard that can record the pieces, positions, and movements of a chess game. This project combines the experience of playing on a physical chessboard with some of the advantages of a digital chess game. Using shift registers, hall effect sensors, and magnets. Wizard Chess senses where pieces are on the squares and records that information. Using other open-source chess libraries, the board is able to detect and record moves. When an illegal move is made, the board alerts the player on the display screens. Display screens also display a clock that players can adjust the time limit of, as well as stop and start with buttons on their side of the board. It is built by students of the [Open Source Hardware Enterprise (oshe.io) 
@@ -65,6 +65,9 @@ For more information like cost and store links look at: [Bill_of_Materials.txt](
 | [Project Materials & Instructions](<Project Materials & Instructions>) | Assembly documentation, tool requirements, and bill of materials |
 | [Testing](<Testing>) | Test code for chess library and sensors |
 | [prototpye](<prototype>) | Final code for the functional prototype |
+
+<img width="566" height="562" alt="Screenshot 2026-12-07 144449" src="https://github.com/user-attachments/assets/98a6c681-d1c6-4228-afe6-057e6bd2500c" />
+
 
 ## ⚠️ What's missing from the project
 The functional prototype still has a couple bugs that are to be worked on in Spring 2027. With the current chess engine, certain check and checkmate combinations are not recognized. Some more advanced common chess moves like castling are not recognized. These complications may cause the game to break or may require players to take back the moves that were made. The current push buttons move from the bottom, which can make assembly and sometimes gameplay a little tricky. Even though there are PCB board designs in the repository, this project has not yet incorporated a PCB board into the design.
