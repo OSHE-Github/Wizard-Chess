@@ -29,7 +29,7 @@ Wizard Chess is an open-source chessboard that aims to have a physical chessboar
 | Small Nuts | M2 Nuts | 4 |
 | Super Glue | Gorilla Glue | 1 |
 | Bread Board | Bread Board | 1 |
-| Jumper Ribon Cables | 240pcs Dupont Wire Kit, 10cm and 20cm Jumper Cables, 40-Pin M-F/M-M/F-F, Breadboard Jumper Ribbon Cables Kit | 1 |
+| Jumper Ribbon Cables | 240pcs Dupont Wire Kit, 10cm and 20cm Jumper Cables, 40-Pin M-F/M-M/F-F, Breadboard Jumper Ribbon Cables Kit | 1 |
 
 
 For more information like cost and store links look at: [Bill_of_Materials.txt](<Project Materials & Instructions/Bill_of_Materials.txt>)
