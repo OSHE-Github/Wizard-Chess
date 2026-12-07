@@ -10,9 +10,8 @@ Wizard Chess is an open source chessboard that aims to have a physical chessboar
 ### What V1 does (as of Fall 2026)
 | **Subsystem** | **Capabilities**|
 |---|---|
-| Sensors |
-| User Interface |
-| Firmware |
+| Sensors | Can detect a range of 0.3 to 0.4 inches from the center of the square. |
+| User Interface | Gives user options for timers or no timer at all. Displays the board layout on the screen. Alerts user of an illegal move and shows them how to rest the board. Tells user what players turn it is. Displays check and checkmate messages. Displays winner/looser screen. |
 
 ## 💻 Getting Started
 ### 🧱 Bill of Materials (BOM)
