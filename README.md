@@ -67,7 +67,7 @@ For more information like cost and store links look at: [Bill_of_Materials.txt](
 | [prototpye](<prototype>) | Final code for the functional prototype |
 
 ## ⚠️ What's missing from the project
-The functional protoype still has a couple bugs that are to be worked on in Spring 2027. With the current chess engine, certain check and checkmate combinations are not recognized. Some more advanced commone chess moves like castling are not recongnized. These complications may cause the game to break or may require players to take back the moves that were made. The current push buttons move from the bottom which can make assembly and sometimes gameplay a little tricky. Even though there are PCB board designs in the repository, this project has not yet incorporated a PCB board into the design.
+The functional prototype still has a couple bugs that are to be worked on in Spring 2027. With the current chess engine, certain check and checkmate combinations are not recognized. Some more advanced common chess moves like castling are not recognized. These complications may cause the game to break or may require players to take back the moves that were made. The current push buttons move from the bottom, which can make assembly and sometimes gameplay a little tricky. Even though there are PCB board designs in the repository, this project has not yet incorporated a PCB board into the design.
 
 ## 👥 Team
 Current team (Fall 2026, V1): Emma A, Devon F, Nathaniel V, and Lily V.
