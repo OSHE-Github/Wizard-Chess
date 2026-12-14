@@ -19,6 +19,7 @@ Wizard Chess is an open-source chessboard that aims to have a physical chessboar
 
 | **Part Type** | **Part Name** | **Quantity** |
 |---|---|---|
+| ESP32 | ESP32-devkit-v1 | 1
 | Hall Effect Sensors | DRV5032FALPGM | 64 |
 | PISO Shift Registers | SN74HC165 | 8 |
 | Magnets | 50 Neodymium Magnet | 32 |
