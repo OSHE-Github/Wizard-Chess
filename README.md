@@ -12,6 +12,7 @@ Wizard Chess is an open-source chessboard that aims to have a physical chessboar
 |---|---|
 | Sensors | Can detect a range of 0.3 to 0.4 inches from the center of the square. |
 | User Interface | Gives user options for timers or no timer at all. Displays the board layout on the screen. Alerts user of an illegal move and shows them how to rest the board. Tells user what players turn it is. Displays check and checkmate messages. Displays winner/looser screen. |
+|Software| Uses OLED_I2C V2.10 & HTCW_Chess for the display and (incomplete) move checking.|
 
 ## 💻 Getting Started
 ### 🧱 Bill of Materials (BOM)
@@ -70,7 +71,7 @@ For more information like cost and store links look at: [Bill_of_Materials.txt](
 
 
 ## ⚠️ What's missing from the project
-The functional prototype still has a couple bugs that are to be worked on in Spring 2027. With the current chess engine, certain check and checkmate combinations are not recognized. Some more advanced common chess moves like castling are not recognized. These complications may cause the game to break or may require players to take back the moves that were made. The current push buttons move from the bottom, which can make assembly and sometimes gameplay a little tricky. Even though there are PCB board designs in the repository, this project has not yet incorporated a PCB board into the design.
+The functional prototype still has a couple bugs that are to be worked on in Spring 2027. With the current chess engine, certain check and checkmate combinations are not recognized. Some more advanced common chess moves like castling are not recognized. These complications may cause the game to break or may require players to take back the moves that were made. The current push buttons move from the bottom, which can make assembly and sometimes gameplay a little tricky. Even though there are PCB board designs in the repository, this project has not yet incorporated a PCB board into the design. The move checking engine has a few issues and is not completely functional. We will switch to a different library (one from OpenChess) next semester.
 
 ## 👥 Team
 Current team (Fall 2026, V1): Emma A, Devon F, Nathaniel V, and Lily V.
@@ -84,4 +85,5 @@ Current team (Fall 2026, V1): Emma A, Devon F, Nathaniel V, and Lily V.
 
 ## License
 This project including design files, source code, and more is licensed under [GNU Public License v3.0](<LICENSE>)
+Original code from HTCW_Chess is licensed under the MIT License.
   
