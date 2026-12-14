@@ -85,5 +85,5 @@ Current team (Fall 2026, V1): Emma A, Devon F, Nathaniel V, and Lily V.
 
 ## License
 This project including design files, source code, and more is licensed under [GNU Public License v3.0](<LICENSE>)
-Original code from HTCW_Chess is licensed under the [MIT License]<prototype/htcw_chess/LICENSE>.
+Original code from HTCW_Chess is licensed under the [MIT License](<prototype/htcw_chess/LICENSE>).
   
