@@ -66,7 +66,7 @@ For more information like cost and store links look at: [Bill_of_Materials.txt](
 | [Datasheets](<Datasheets>) | Datasheets for all sensors and electrical compoenents |
 | [Project Materials & Instructions](<Project Materials & Instructions>) | Assembly documentation, tool requirements, and bill of materials |
 | [Testing](<Testing>) | Test code for chess library and sensors |
-| [prototpye](<prototype>) | Final code for the functional prototype |
+| [prototpye](<prototype>) | Final code for the functional prototype. Install using the Arduino IDE after downloading and installing OLED_I2C V2.10 |
 
 <img width="566" height="562" alt="Screenshot 2026-12-07 144449" src="https://github.com/user-attachments/assets/98a6c681-d1c6-4228-afe6-057e6bd2500c" />
 
